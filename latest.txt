@@ -1,4 +1,4 @@
-jHuvXPv12Cm5pjVuGYbqcTB29yAT38lgXwTUDaFJb0O7Ccr/5me+rnsj7FmXQH7lXSgaKJBxqLXL4ZthaEH6EcE9JbDneAe6X3e7Ryqx+qdFYyGoqbJL3WI3aSpyBSg26PmJumAMjudCbK85ygb11MBTZ0bdoEHdxsHeJgRHpd3J/rwXH4QgTnt4hLuNZNSqCEh29TnPjoxsLhQy10gmZQhYYHJ+WsFqm73omC61rBo1ecQl6PgbkOMdw3X11BH9rPJuWkhxovdeVUwM1ozgBtZ3ioQ36f2IXt29aNYeYfaAIWu0pm4HZ5bgIi0fLLv2/mNYBdOxIPnObJlZWQ46HypMgGQB3rxICqGJUDe6I1VKtdGPahVLJ96s9F7pW75iMlGSEatrml2IVel/EiEBZyt+/9YVteRa3L4QHlBDMKeUthKVvWV/hE+cBoHDO80DxuvE6oYlP1hoaBU5TcpEvsXekdepe1cqyNfAaOT3UIj1BHCKZFYxhAdcXj1zU4WG
+BEQac0qlusugJsOYl+YVj2p0uxPpkLd5GLH3Zf3FWdxqEy32yw55mkJ00cvD46TwUl6DuhGLge0IfWiGogvMWNph8vf0s15RSYbHLjLSafX7yD5ZoTJRwCdQr+WKk7rRtDEPAt5YQ/aT3qzIhIDaOmOqGvUql/QB2l1hUSLqTtmZy5YVxWrXI1K8LzDDR0it5zUxvIpVr3uxlhbosHBf8a4LYWWmSDtAfR3cll0BGzGjOvDytGsEgDwTHewzNO0fwkdze+fZugNSxHlGTfzF44pYv/wwM9ZooYgPvXARzNGwbaMha9WLqlqlQxeN8Gmn58awgg85b58C2I6gSiqy40kfRGM9Nhdpz1YLGWmRLoxUl83tn/aJImo3YVtjeC9zr+H0AGq0IO+UTUzxQ0N1hcwznBGjdT+ObC0Qem0K0umKZHGcThbJuoVRl231XTjQhz/CYSOcULTpE4dXTICmfwT3NWzW0gBvB6d7q/UmkavgPv+G9/m4iPGchpDcHuY/
 {
  "name": "0.4",
  "notes": "문제를 1,605개에서 5,040개로 늘렸어요. 이제 앱 안에서 바로 업데이트할 수 있어요.",
@@ -7,12 +7,12 @@ jHuvXPv12Cm5pjVuGYbqcTB29yAT38lgXwTUDaFJb0O7Ccr/5me+rnsj7FmXQH7lXSgaKJBxqLXL4Zth
   "minApk": 4,
   "file": "web-4.zip",
   "size": 744489,
-  "sha256": "5ff80f39c9b71d324682ca3b5319672a640e14ca313da47755810f8c5dc4ff75"
+  "sha256": "5d647f4e85ffbd9ab1350eaf2e096ff3c594e07fe4494fec5a062b71d429e153"
  },
  "apk": {
   "code": 4,
   "file": "app-4.apk",
   "size": 766994,
-  "sha256": "a63a4ad8f6fb2dc24a672018e00a2f715937ebece8554b62a48a13e89f5df4b4"
+  "sha256": "939159615a09c78e1f06380b30000cd2eadb22e7aae84edd023333cf70cd5910"
  }
 }
