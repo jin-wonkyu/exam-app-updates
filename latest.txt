@@ -1,18 +1,18 @@
-BEQac0qlusugJsOYl+YVj2p0uxPpkLd5GLH3Zf3FWdxqEy32yw55mkJ00cvD46TwUl6DuhGLge0IfWiGogvMWNph8vf0s15RSYbHLjLSafX7yD5ZoTJRwCdQr+WKk7rRtDEPAt5YQ/aT3qzIhIDaOmOqGvUql/QB2l1hUSLqTtmZy5YVxWrXI1K8LzDDR0it5zUxvIpVr3uxlhbosHBf8a4LYWWmSDtAfR3cll0BGzGjOvDytGsEgDwTHewzNO0fwkdze+fZugNSxHlGTfzF44pYv/wwM9ZooYgPvXARzNGwbaMha9WLqlqlQxeN8Gmn58awgg85b58C2I6gSiqy40kfRGM9Nhdpz1YLGWmRLoxUl83tn/aJImo3YVtjeC9zr+H0AGq0IO+UTUzxQ0N1hcwznBGjdT+ObC0Qem0K0umKZHGcThbJuoVRl231XTjQhz/CYSOcULTpE4dXTICmfwT3NWzW0gBvB6d7q/UmkavgPv+G9/m4iPGchpDcHuY/
+ehJ1Ng5twO6I67Rz3pxGK9nccvB5Lq017tqdwCNVsp4W1alskFAPU9OkUdmscmHQ2oCZMyVoBchWOv1HBtZJpqXChDykkcZOj7BXG7a1qtonCqsIIwOJdkvNqZOG+lFNE1dl1FiCHWSIs0P6/2qwiIeM6PzgM2NVSbsD3oqB2lp7nMV7vN4DYPxGJPXlBOuq9BIsAvSHOxedimLzwLTWukP2l/ar16V33xUxrU0SaKhFLN3eOFHrmyLrwqmjuQ9v8LCgGdatjdOy1cd6getfpLS185WMS5MDKFNEnkQtjoYynFZcPvzIfx6tZmjC/bdIv1InV2DKkxpkkGZSvaAmq4zQe//apegSasSekuUVQ3eoSXE4cKZ61AJ6grZ55KPzcon0GlotsppJuZGpw7JaHiz2zxa61O3E2HeAhmsKjMOFjLp8lNADBLPC5rB6Myb11xfjfRxbH/1WuOSoKRwxN/l+2s+mDDVh2iSjnf2bBA/BF/CQccwtpP5wP1yWRwUE
 {
- "name": "0.4",
- "notes": "문제를 1,605개에서 5,040개로 늘렸어요. 이제 앱 안에서 바로 업데이트할 수 있어요.",
+ "name": "0.5",
+ "notes": "개념 정리와 문제 풀이 화면을 새로 고쳤어요. 이어서 학습, 가리고 외우기, 별표, 글자 크기 조절이 생겼어요.",
  "web": {
-  "code": 4,
+  "code": 5,
   "minApk": 4,
-  "file": "web-4.zip",
-  "size": 744489,
-  "sha256": "5d647f4e85ffbd9ab1350eaf2e096ff3c594e07fe4494fec5a062b71d429e153"
+  "file": "web-5.zip",
+  "size": 747693,
+  "sha256": "f629bc7f902c26a6a5ff6fe9b82ef1b304b5f2fdd520e138700b2e79e2da87c1"
  },
  "apk": {
-  "code": 4,
-  "file": "app-4.apk",
-  "size": 766994,
-  "sha256": "939159615a09c78e1f06380b30000cd2eadb22e7aae84edd023333cf70cd5910"
+  "code": 5,
+  "file": "app-5.apk",
+  "size": 771090,
+  "sha256": "408fbad5880aa229af59731014d7a4f708b6e833b78dc66e16327286fcf69c4c"
  }
 }
