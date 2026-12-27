@@ -1,13 +1,13 @@
-ehJ1Ng5twO6I67Rz3pxGK9nccvB5Lq017tqdwCNVsp4W1alskFAPU9OkUdmscmHQ2oCZMyVoBchWOv1HBtZJpqXChDykkcZOj7BXG7a1qtonCqsIIwOJdkvNqZOG+lFNE1dl1FiCHWSIs0P6/2qwiIeM6PzgM2NVSbsD3oqB2lp7nMV7vN4DYPxGJPXlBOuq9BIsAvSHOxedimLzwLTWukP2l/ar16V33xUxrU0SaKhFLN3eOFHrmyLrwqmjuQ9v8LCgGdatjdOy1cd6getfpLS185WMS5MDKFNEnkQtjoYynFZcPvzIfx6tZmjC/bdIv1InV2DKkxpkkGZSvaAmq4zQe//apegSasSekuUVQ3eoSXE4cKZ61AJ6grZ55KPzcon0GlotsppJuZGpw7JaHiz2zxa61O3E2HeAhmsKjMOFjLp8lNADBLPC5rB6Myb11xfjfRxbH/1WuOSoKRwxN/l+2s+mDDVh2iSjnf2bBA/BF/CQccwtpP5wP1yWRwUE
+aZh2XYbiGDIVJ5c1HlX0xt5Ynsql6s5KJHs7sqfs/ysKsnlqNuzNCCdGutnWAs2yeRkBxqucxzhZe0QO8FF0EgAYGjv+5JbBhg2FYCz+wZpPzI0IQ2lypwvQYzCfGvR5chYp3lJGRyWcG2iLOqS3RinhBffh5WyebK4fpZawYSEhn1O203T6W+2U9gphIw7TDtDxvod7ZnHd5tGPPYi76De3/McCUfyoNygpgdLJ1WiKm3kxgdVLDtOOkYxlgeiEYMQIDSwMBYCc4cmvx+fEsMIp2klplwsXKoeVmOqGAEU6iXelNu537sV7XsmkOwH7CFQEETWlKLi0y3ZBOdcQQeW2WEDTP2I3S/5SI/l92e0P9RfoMebjc56hYqC6IF49DJxd29+s32duYTjjnvDBDZJsMut0dPMG8cpkQG7EaEyzCGKDNlC7tqhxb1Nbjl+2bAH5KjBqQEFFZ41fJjBCAwx/HMFvEVdrbopBTTDUF6s1zJ+KTvQcTg5PySwRKTxU
 {
- "name": "0.5",
- "notes": "개념 정리와 문제 풀이 화면을 새로 고쳤어요. 이어서 학습, 가리고 외우기, 별표, 글자 크기 조절이 생겼어요.",
+ "name": "0.5.1",
+ "notes": "새 문제 100개를 추가했어요. 한자 25, 정보처리기사 20, 정보보안기사 20, 빅데이터분석기사 20, 컴활 1급 실기 15.",
  "web": {
-  "code": 5,
+  "code": 6,
   "minApk": 4,
-  "file": "web-5.zip",
-  "size": 747693,
-  "sha256": "f629bc7f902c26a6a5ff6fe9b82ef1b304b5f2fdd520e138700b2e79e2da87c1"
+  "file": "web-6.zip",
+  "size": 762944,
+  "sha256": "9c20beb42fe1b61dc9d02e5b6538102bc488a64bfe33f607395f03a9c49b4884"
  },
  "apk": {
   "code": 5,
